@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- 🔐 LOGIN PAGE -->
+    <div class="login-container" id="loginPage">
+        <h2>🎬 Welcome to MovieBooking</h2>
+        <p class="sub">Login to continue</p>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+        <p id="error"></p>
+    </div>
+
+    <!-- 🎟️ BOOKING PAGE -->
+    <div class="container hidden" id="bookingPage">
+        <header>
+            <h1>🎥 Book Your Seats</h1>
+            <button class="logout" onclick="logout()">Logout</button>
+        </header>
+
+        <div class="movie-container">
+            <label>Select Movie</label>
+            <select id="movie">
+                <option value="200">PEDDI (₹200)</option>
+                <option value="180">SALAAR (₹180)</option>
+                <option value="150">OG (₹150)</option>
+            </select>
+        </div>
+
+        <div class="screen">SCREEN</div>
+
+        <div class="seats">
+            <div class="row">
+                <div class="seat"></div><div class="seat"></div>
+                <div class="seat"></div><div class="seat"></div>
+                <div class="seat"></div><div class="seat"></div>
+            </div>
+            <div class="row">
+                <div class="seat"></div><div class="seat occupied"></div>
+                <div class="seat"></div><div class="seat"></div>
+                <div class="seat occupied"></div><div class="seat"></div>
+            </div>
+        </div>
+
+        <p class="text">
+            🎟 Seats: <span id="count">0</span> |
+            💰 Total: ₹<span id="total">0</span>
+        </p>
+
+        <button class="book-btn" onclick="book()">Book Now</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
